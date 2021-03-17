@@ -2,6 +2,7 @@ The TA-pihole_dns modular input will interact with the Pi-hole FTL API using GET
 
 ```
 Tested on: Pi-hole v5.2.4 Web Interface v5.4 FTL v5.7
+Add-on Version: 1.3.0
 ```
 
 # Prerequisites
