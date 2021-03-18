@@ -5,6 +5,8 @@ Tested on: Pi-hole v5.2.4 Web Interface v5.4 FTL v5.7
 Add-on Version: 1.3.0
 ```
 
+**NOTE**: If you have previously setup the modular input prior to version 1.3.0 of this add-on, Please see [Updating to New Modular Inputs](https://github.com/ZachChristensen28/TA-pihole_dns/wiki/Updating-to-new-modular-Inputs) before proceeding. 
+
 # Prerequisites
 
 - Obtain API Credentials.
